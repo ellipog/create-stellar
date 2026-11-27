@@ -1,12 +1,12 @@
 name = "Create Stellar v2.0"
 author = "ellipog"
-version = "2.0.5"
+version = "2.0.6"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "791ac773e8909fd09c0c0d1eca0097d20803e9476aaee7a54832899c6cfcf095"
+hash = "7de1af80169e379d71b241a9ea1331cea840287488ba34d3eda07a043c1e2f29"
 
 [versions]
 minecraft = "1.21.1"

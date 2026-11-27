@@ -545,10 +545,6 @@ file = "config/betterfortresses/neoforge-1_21/itemframes.json"
 hash = "aef7dd714b087c22ce39a537742d8705320d01994327a70d92416987bcf5951e"
 
 [[files]]
-file = "config/bhmenu-client.toml"
-hash = "b875aae6f010cc4b1fc03e4caacdb422f37a697ed3d21a412a497de1247d0dc3"
-
-[[files]]
 file = "config/biomesoplenty/biome_toggles.json"
 hash = "adcd92e2dd2d6ca3528b4ded3a159fce6f4a3951e815d60494dc277d12289106"
 
@@ -1079,6 +1075,10 @@ hash = "43d5cdfc1997a8aaabfc301e746b773319999d348661a1a7a04b37a70fda93c1"
 [[files]]
 file = "config/sable-server.toml"
 hash = "9c3e9012ea23ca1449fdfc7df7a8134d4f0f2eacc46f8f8c1ab9ccb2b4510783"
+
+[[files]]
+file = "config/shockbyte.json"
+hash = "f3427dc78d245350f438d8fca62503a5dfb987653fedebac280a2152c0252237"
 
 [[files]]
 file = "config/simulated-client.toml"
@@ -3155,11 +3155,6 @@ hash = "f6f723c2d15da3b36a2c29408deb914f6c4bdbe4a20aa652f3f07642011fce8e"
 metafile = true
 
 [[files]]
-file = "mods/bisecthosting-server-integration-menu-neoforge.pw.toml"
-hash = "e3d12b69f218240aff7e92b97d5d47a08c154259adacd70352f4c05c3ede151d"
-metafile = true
-
-[[files]]
 file = "mods/bookshelf.pw.toml"
 hash = "cf914684c4151076b726116a66f7bc81a6116655551bcce70a9e64e34e5aa308"
 metafile = true
@@ -3637,6 +3632,11 @@ metafile = true
 [[files]]
 file = "mods/selene.pw.toml"
 hash = "434fbe116618b5b950edcefd05e33f33831b8fa40f47a0970e394f81c3c4c197"
+metafile = true
+
+[[files]]
+file = "mods/shockbyte-link.pw.toml"
+hash = "08d42bea4967cf325380058e489cdde4cc8c2af1e2dff65acc63075eb73030ee"
 metafile = true
 
 [[files]]

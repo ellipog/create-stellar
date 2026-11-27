@@ -1,0 +1,13 @@
+name = "Shockbyte Link"
+filename = "shockbytelink-neoforge-mc1.21.1.jar"
+side = "client"
+
+[download]
+hash-format = "sha1"
+hash = "c96cb0e8f9bd253f12ba70c699d5c09daf0301cf"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9075558
+project-id = 1722100
