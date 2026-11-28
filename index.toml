@@ -33,6 +33,10 @@ file = "config/MouseTweaks.cfg"
 hash = "4069ce1a439d8c37453c1b1e9f2037e0942674c7e48723a39b37eab245792ad4"
 
 [[files]]
+file = "config/Veinminer/settings.json"
+hash = "259f49e3949a84fdaf932c9e39e476f700ae111369e0931a805d9043d28d5638"
+
+[[files]]
 file = "config/accdelight.json"
 hash = "54da2ffa237b5ae41f198a247306c9578e6b1cb9f35376470c7ab3cfb66e7e13"
 
